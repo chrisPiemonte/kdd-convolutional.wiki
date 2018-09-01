@@ -1,4 +1,4 @@
-[Home](https://github.com/cmencar/srbd-anaconda/wiki)
+[Home](https://github.com/chrisPiemonte/kdd-convolutional/wiki)
 
 1 - [Reti Neurali](https://github.com/chrisPiemonte/kdd-convolutional/wiki/Reti-neurali)
   * [Modello matematico](https://github.com/chrisPiemonte/kdd-convolutional/wiki/Reti-neurali#11---modello-matematico)
