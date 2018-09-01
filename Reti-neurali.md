@@ -7,7 +7,7 @@ Introdotte negli anni ‘50, ispirate all’architettura del cervello umano e pr
 Il neurone è l’elemento basilare del sistema nervoso, tanto che può essere considerato l’unità di calcolo primaria alla base della mente umana. In figura è mostrata la rappresentazione biologica di un neurone ed il modello matematico ad esso ispirato: ogni neurone riceve in input il segnale dai suoi dendriti e, una volta elaborato, produce un segnale di output lungo il suo unico assone, che una volta diramatosi lo collega ai neuroni successivi attraverso le sinapsi.
 
 <p align="center">
-<img src="https://github.com/cmencar/srbd-anaconda/blob/master/doc/images/neuron.png?raw=true" width="400">
+<img src="https://github.com/chrisPiemonte/kdd-convolutional/blob/master/doc/images/neuron.png?raw=true" width="400">
 </p>
 
 Questa attività biologica può essere rappresentata da un modello matematico nel quale i segnali che viaggiano attraverso gli assoni interagiscono con i dendriti dei neuroni con i quali sono collegati. La modifica delle sinapsi (i pesi w), rappresenta l’apprendimento. Nel modello base i dendriti portano il segnale al corpo della cellula, dove sono sommati: se il risultato di questa somma supera una certa soglia, il neurone attiva l’impulso attraverso l’assone. Tale somma viene attivata da una funzione di attivazione. In altre parole, ogni neurone esegue un prodotto vettoriale tra i suoi input e il suo set di pesi, somma un termine di distorsione (bias) e infine applica una funzione di attivazione non lineare. La funzione di attivazione deve necessariamente essere non lineare, in caso contrario la rete neurale si ridurrebbe ad un modello lineare generalizzato.
